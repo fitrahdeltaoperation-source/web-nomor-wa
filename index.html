@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="X-UA-Compatible" content="ie=edge">
+  <title>NOMOR WA</title>
+  <!---- css  ----->
+  
+  <style>
+  .page{
+       display: none;
+    }
+    .active{
+      display: block;
+    }
+  
+  
+  nav {
+    display: flex;
+    justify-content: center;/* tengah horizontal*/
+    border: ;
+    width: 100%;
+    height: 100%;
+    gap: 10px; /* jarak antar tombol*/
+    flex-wrap: wrap;
+  }
+  
+  button {
+    padding: 10px 15px;
+    
+    border: none;
+    background: #3498db;
+    color: white;
+    border-radius: 8px;
+  }
+    
+    /* responsiv hp/penyesuaian layar ke tiap-tiap device*/
+    @media (max-width: 600px) {
+      nav{
+        flex-direction: row;
+        align-items: center;
+      }
+      
+      button {
+        width: %;
+        max-width: px;
+      }
+    }
+    /*
+    main {
+      flex: 1;
+    }
+    footer {
+      text-align: center;
+      padding: 15px;
+      border-top: 2px #ccc;
+      background: #f9f9f9;
+    }
+    */
+    /*
+    .border {
+      text-align: center;
+      border: 1px solid black;
+      padding: 10px;
+      margin: auto;
+      width: 200px;
+      padding-top: px;
+    }
+    */
+    .border {
+      justify-content: center;
+    }
+  </style>
+</head>
+<body>
+  <!---- multi halaman ----->
+  <nav>
+    <button
+    onclick="showPage('home')">home</button>
+    <button
+    onclick="showPage('about')">about</button>
+    <button
+    onclick="showPage('contact')">contact</button>
+  </nav>
+  
+  <!---- halaman home ----->
+  <div class="border">
+  <div id="home" class="page active">
+    <div class="">
+      <h3>NOMOR INI DI PINDAHKAN KE NOMOR 0896-7918-5031</h3><br>
+      <p>catatan:web ini tidak bisa disempurnakan karena keterbatasan
+      waktu yang tidak memadai dan jika nomor tidak terdaftar di wa maka nomor ini belum di daftarkan ke wa</p>
+    </div>
+  </div>
+  </div>
+  <!---- halaman about ----->
+  <div id="about" class="page">
+    <h1>helo</h1>
+  </div>
+  
+  <!---- halaman contact ---->
+  <div id="contact" class="page">
+    <h1>apa kabar?</h1>
+    
+    
+    <div>
+       <button
+    onclick="showPage('klik')">klik</button>
+    </div>
+    <div id="klik" class="page">
+      
+      
+    </div>
+       
+  </div>
+  
+  <!---- javascript ----->
+  <script>
+    function showPage(pageid) {
+      let pages =
+      document.querySelectorAll('.page');
+      
+      pages.forEach(page => {
+        page.classList.remove('active');
+      });
+      
+      document.getElementById(pageid).classList.add("active");
+    }
+  </script>
+</body>
+</html>
